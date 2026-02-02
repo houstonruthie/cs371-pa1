@@ -52,7 +52,6 @@ typedef struct {
     float request_rate;  /* Computed request rate (requests per second) based on RTT and total messages. */
 } client_thread_data_t;
 
-/* ---------- Helpers (small, boring, important) ---------- */
 
 static void die_perror(const char *msg) {
     perror(msg);
